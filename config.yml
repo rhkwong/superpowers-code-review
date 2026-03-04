@@ -1,0 +1,20 @@
+name: superpowers-code-review
+version: 1.0.0
+description: Request, conduct, and receive code reviews with structured severity triage and technical rigor
+files:
+  - path: files/QUICK_REFERENCE.md
+    dest: .claude/docs/superpowers-code-review/QUICK_REFERENCE.md
+  - path: files/RECEIVING_CODE_REVIEW.md
+    dest: .claude/docs/superpowers-code-review/RECEIVING_CODE_REVIEW.md
+  - path: files/CODE_REVIEWER_AGENT.md
+    dest: .claude/docs/superpowers-code-review/CODE_REVIEWER_AGENT.md
+instructions:
+  - targets:
+      claude: CLAUDE.md
+      cursor: .cursorrules
+      copilot: .github/copilot-instructions.md
+      default: AGENTS.md
+    content: |
+      ## Code Review
+
+      Request code review after each major task or before merging; conduct reviews as a senior reviewer with severity-categorized feedback; and evaluate received feedback with technical rigor before implementing. See `.claude/docs/superpowers-code-review/QUICK_REFERENCE.md` for when and how to trigger reviews, `.claude/docs/superpowers-code-review/RECEIVING_CODE_REVIEW.md` for the protocol on evaluating and responding to feedback, and `.claude/docs/superpowers-code-review/CODE_REVIEWER_AGENT.md` for the reviewer persona and dispatch template.

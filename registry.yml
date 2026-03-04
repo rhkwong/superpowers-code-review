@@ -1,0 +1,26 @@
+author: obra
+license: MIT
+category: quality
+stability: beta
+tags: [code-review, quality, workflow, subagent, feedback]
+agents: [claude, cursor, windsurf, copilot]
+languages: [any]
+min_symposia_version: ">=0.5.0"
+
+when_to_use: after completing major tasks, before merging to main, when dispatching code-reviewer subagents, when receiving review feedback from external reviewers
+not_when: rapid prototyping where review overhead is not justified, trivial single-line fixes
+
+scenarios:
+  - Dispatching a code-reviewer subagent after each task in subagent-driven development
+  - Reviewing completed features against original plans before merging
+  - Evaluating and responding to external reviewer feedback with technical rigor
+
+problems:
+  - Issues cascade when code review is skipped between tasks
+  - Agents give performative agreement to review feedback instead of technical evaluation
+  - Review feedback lacks severity categorization, making triage difficult
+
+depends_on: []
+complements: []
+conflicts_with: []
+supersedes: null
